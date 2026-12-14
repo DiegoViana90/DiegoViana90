@@ -13,13 +13,13 @@
 ## Projeto em destaque
 
 <p>
-  <a href="https://github.com/DiegoViana90/BoraCall"><img src="https://raw.githubusercontent.com/DiegoViana90/BoraCall/db208bb/src/BoraCall.Web/wwwroot/images/boracall-mark.png" width="36" height="36" alt="" /></a>
-  <strong><a href="https://github.com/DiegoViana90/BoraCall">BoraCall</a></strong>
+  <a href="https://boracall.com.br/"><img src="https://boracall.com.br/images/boracall-mark.png" width="36" height="36" alt="" /></a>
+  <strong><a href="https://boracall.com.br/">BoraCall</a></strong>
 </p>
 
 Chamadas privadas, chat e compartilhamento de tela direto no navegador. Desenvolvido com **ASP.NET Core, SignalR e WebRTC P2P**.
 
-[Experimentar o BoraCall](https://boracall.com.br/) · [Ver o código](https://github.com/DiegoViana90/BoraCall)
+[Experimentar o BoraCall](https://boracall.com.br/)
 
 ## Tecnologias
 
